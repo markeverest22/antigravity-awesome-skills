@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-07-27T05:03:49.000Z",
-  "total": 1992,
+  "generatedAt": "2026-07-28T15:21:12.000Z",
+  "total": 1993,
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -10420,6 +10420,41 @@
         "art"
       ],
       "path": "skills/brooks-test/SKILL.md"
+    },
+    {
+      "id": "browser-act",
+      "canonical_id": "browser-act",
+      "name": "browser-act",
+      "description": "Use BrowserAct for authenticated browser automation, JS-rendered extraction, screenshots, parallel sessions, verification handling, and human handoff.",
+      "category": "browser-automation",
+      "risk": "critical",
+      "source": "https://github.com/browser-act/skills/tree/main/browser-act",
+      "source_type": "official",
+      "source_repo": "browser-act/skills",
+      "license": "MIT",
+      "license_source": "https://github.com/browser-act/skills/blob/main/LICENSE",
+      "tags": [
+        "browser-automation",
+        "web-extraction",
+        "ai-agents",
+        "cli",
+        "multi-session"
+      ],
+      "triggers": [
+        "browser-automation",
+        "web-extraction",
+        "ai-agents",
+        "cli",
+        "multi-session",
+        "browser",
+        "act",
+        "browseract",
+        "authenticated",
+        "automation",
+        "js",
+        "rendered"
+      ],
+      "path": "skills/browser-act/SKILL.md"
     },
     {
       "id": "browser-automation",
@@ -35063,7 +35098,7 @@
       "id": "modellix",
       "canonical_id": "modellix",
       "name": "modellix",
-      "description": "Integrate Modellix unified API/CLI for async AI image and video generation (model run --wait, task download).",
+      "description": "Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download).",
       "category": "creative",
       "risk": "critical",
       "source": "community",
@@ -35074,6 +35109,10 @@
       "tags": [
         "image-generation",
         "video-generation",
+        "audio-generation",
+        "text-to-speech",
+        "speech-to-text",
+        "speech-to-speech",
         "modellix",
         "cli",
         "api"
@@ -35081,16 +35120,16 @@
       "triggers": [
         "image-generation",
         "video-generation",
+        "audio-generation",
+        "text-to-speech",
+        "speech-to-text",
+        "speech-to-speech",
         "modellix",
         "cli",
         "api",
         "integrate",
-        "unified",
         "async",
-        "ai",
-        "image",
-        "video",
-        "generation"
+        "ai"
       ],
       "path": "skills/modellix/SKILL.md"
     },
